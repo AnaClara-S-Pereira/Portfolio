@@ -323,7 +323,7 @@ export default function Portfolio() {
       <section aria-label="Resumo" className="relative z-10 border-t border-white/5 bg-[#0e0e12]/70">
         <dl className="max-w-4xl mx-auto grid grid-cols-3 divide-x divide-white/10 px-4 sm:px-6 py-8 md:py-10 text-center">
           {[
-            { n: "3", r: "Projetos publicados" },
+            { n: "4", r: "Projetos publicados" },
             { n: "11", r: "Tecnologias no dia a dia" },
             { n: "2", r: "Formações em tecnologia" },
           ].map((x) => (
@@ -595,7 +595,7 @@ export default function Portfolio() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-6 max-w-7xl mx-auto w-full [&>*]:max-w-[380px] [&>*]:mx-auto md:[&>*]:max-w-none md:[&>*:last-child]:col-span-2 md:[&>*:last-child]:w-[calc(50%-12px)] lg:[&>*:last-child]:col-span-1 lg:[&>*:last-child]:w-full">
+          <div className="grid grid-cols-1 md:grid-cols-2 auto-rows-fr gap-6 max-w-4xl mx-auto w-full [&>*]:max-w-[420px] [&>*]:mx-auto md:[&>*]:max-w-none">
             <CardProjeto
               url="https://bug-cost.vercel.app/"
               repo="https://github.com/AnaClara-S-Pereira/BugCost"
@@ -619,6 +619,14 @@ export default function Portfolio() {
               categoria="E-commerce"
               descricao="E-commerce de antiguidades de todo o Brasil, que dá um novo propósito a peças antigas mostrando a história, a origem e os detalhes de cada item. Tem vitrine com busca e filtros, página de produto e carrinho."
               tecnologias="Next.js | TypeScript | Tailwind CSS | Supabase"
+            />
+            <CardProjeto
+              url="https://rockify-iota.vercel.app"
+              repo="https://github.com/AnaClara-S-Pereira/rockify"
+              titulo="Rockify"
+              categoria="Música"
+              descricao="Plataforma web para quem curte rock, metal, punk e cenas alternativas. Pesquise qualquer banda e veja formação, discografia e prévias das músicas. O Livro Negro traz um dossiê automático de cada integrante, e ainda tem quiz de perfil musical e personalização de perfil."
+              tecnologias="React | TypeScript | Tailwind CSS | Vite"
             />
           </div>
         </motion.div>
